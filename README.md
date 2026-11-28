@@ -42,10 +42,6 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## Contributing
-
-Contributions, feedback, and episode ideas are welcome! Feel free to open an issue or submit a pull request.
-
 ## License
 
 MIT
